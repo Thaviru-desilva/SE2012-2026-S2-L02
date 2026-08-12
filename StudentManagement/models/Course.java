@@ -1,3 +1,5 @@
+package models;
+
 /**
  * Represents a course with a course code and a title.
  */

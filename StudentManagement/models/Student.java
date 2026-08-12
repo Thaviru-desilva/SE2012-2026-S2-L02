@@ -1,3 +1,5 @@
+package models;
+
 /**
  * Represents a student with an ID and a name.
  */
